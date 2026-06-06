@@ -1,0 +1,4 @@
+{
+"tipo": "Bache en vía",
+"descripcion": "Hay un bache grande en la avenida principal que dificulta el tránsito de vehículos."
+}

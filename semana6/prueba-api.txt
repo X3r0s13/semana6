@@ -1,0 +1,8 @@
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+La API recibe los datos enviados en la petición POST y devuelve una respuesta 
+JSON confirmando que los datos fueron recibidos correctamente.
